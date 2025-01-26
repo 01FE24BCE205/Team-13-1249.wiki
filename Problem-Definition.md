@@ -1,0 +1,25 @@
+    General Definition of Monitor Gimbal
+A monitor gimbal is a device designed to stabilize a camera or monitor, typically used in video production or live streaming. It helps keep the camera or monitor steady, compensating for any unwanted movements or vibrations, ensuring smooth and stable footage.
+In the context of a monitor, a gimbal is a mechanism that allows for smooth, adjustable positioning and stabilization of a monitor while it’s in use.
+![Logo](![Screenshot 2025-01-23 184951](https://github.com/user-attachments/assets/22adf1c2-bb48-4e8f-a11f-78a3c4d7d492) 
+
+
+
+    Problem defination using objectives
+A portable monitor gimbal that requires power to operate. It can mount a camera or smartphone and is made from acrylic sheet, allowing it to stand on a flat surface or table.
+
+
+    Problem defination using Function
+It is a monitor gimbal that can rotate on all axes and is controlled by a sensor, which can direct the object and move according to the object's direction. It will have an adjustable viewing angle.
+![Logo](![Screenshot 2025-01-23 184951](![Screenshot 2025-01-16 192314](https://github.com/user-attachments/assets/6796089b-a901-42a6-9f6e-d8978d54a3f2)) 
+
+     Problem defination using Constraint
+A monitor gimbal costs around 4,000 Rs and has dimensions of 30 cm in height and 12 cm in width. It is designed to hold a mobile phone or camera weighing between 200 g and 300 g. The gimbal comes with a one-year warranty.
+    
+
+     FINAL PROBLEM DEFINATION
+A portable monitor gimbal that requires power to operate. It can mount a camera or smartphone and is made from acrylic sheet, allowing it to stand on a flat surface or table.It is a monitor gimbal that can rotate on all axes and is controlled by a sensor, which can direct the object and move according to the object's direction. It will have an adjustable viewing angle.A monitor gimbal costs around 4,000 Rs and has dimensions of 30 cm in height and 12 cm in width. It is designed to hold a mobile phone or camera weighing between 200 g and 300 g. The gimbal comes with a one-year warranty.
+
+
+![Logo](![Screenshot 2025-01-26 154051](https://github.com/user-attachments/assets/4f5ecc4e-78cf-4bb1-ac86-9cf1560dd558))
+
