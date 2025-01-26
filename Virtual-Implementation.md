@@ -1,0 +1,113 @@
+                                                  2D SKETCHES OF MONITOR GIMBAL
+
+
+![WhatsApp Image 2025-01-13 at 09 35 04_e4f3e06c](https://github.com/user-attachments/assets/2358e68a-b6d4-4805-81e3-9acf5663273e)
+
+
+
+
+
+![WhatsApp Image 2025-01-13 at 09 34 27_b7946f0d](https://github.com/user-attachments/assets/e109fd8b-5ab6-4cfc-8189-80f67a3546d8)
+
+
+
+
+
+
+![WhatsApp Image 2025-01-13 at 09 36 26_592e8a96](https://github.com/user-attachments/assets/2bdcb5c5-6e60-4484-a128-0e2351c407de)
+
+
+
+
+
+
+![WhatsApp Image 2025-01-13 at 09 34 09_a8b597d7](https://github.com/user-attachments/assets/875434db-a791-495e-a6a4-1b92454a2cd3)
+
+
+
+
+
+                                                     3D SKETCHES OF MONITOR GIMBAL
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/798066fe-8535-4b87-8f9a-b6bacf495944)
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/5618deea-306e-44d9-a927-c452ea2e9fb2)
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/f252672e-2182-46fc-8e74-218d9330aff2)
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/74be7d35-d2fa-4c5b-8d6a-969daa51a808)
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/a944e502-0c8b-4e8e-9d3c-c0f5501f67ed)
+
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/cc8348f8-36fc-4a0c-b4c7-13542da9281f)
+
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/650bf8af-ed48-4cb6-b688-4065adc1e40c)
+
+
+![WhatsApp Image 2025-01-21 at 09 49 56_a4b059ad](https://github.com/user-attachments/assets/0c34a7ee-9a00-4c88-bd23-2cedca42c0bb)
+
+
+
+
+
+                                                         FLOW CHART OF MONITOR GIMBAL
+
+
+
+
+### ## ![WhatsApp Image 2025-01-21 at 10 47 50_273cfd90](https://github.com/user-attachments/assets/64262408-8760-4a7b-9ccb-da130ab38f04)
+
+
+
+
+
+                                                           CIRCUIT DIAGRAM OF MONITOR GIMBAL
+
+
+![WhatsApp Image 2025-01-25 at 13 23 43_d936bccf](https://github.com/user-attachments/assets/159f6541-f3a3-4fe9-ab08-a0dd6aa129f4)
+
+
+
